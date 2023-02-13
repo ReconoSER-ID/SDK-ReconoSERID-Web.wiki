@@ -21,6 +21,8 @@ refreshToken | String | 100 | Null
 errorDescription | String | 3000 | Null
 expiresIn | Integer | 4 | Tiempo en el que expira el Token
 
+<br>
+
 # Solicitud Validación Estado
 <p>Método para generar o actualizar una solicitud de validación</p>
 <p>Tipo de Método: POST</p>
@@ -58,6 +60,17 @@ errorEnTransaccion | Object | N/A | Error   de la transacción
 Código | Int | 3 | Código   Error
 Descripción | String | 1000 | Descripción   Error
 
+<br>
+
+# Guardar Biometría
+
+<p>Método para capturar la selfi de la persona para ello requeriremos de tres parámetros de los pasos anteriores
+<br>
+ 1. procesoConvenioGuid
+<br>
+ 2. guidCiudadano
+<br>
+ 3. estadoProceso</p>
 
 
 
