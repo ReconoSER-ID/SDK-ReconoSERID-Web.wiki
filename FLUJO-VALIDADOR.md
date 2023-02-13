@@ -12,7 +12,7 @@ Nombre | Tipo | Max longitud | Requerido | Descripción
 
 <br>
 
-### Parámetros de entrada
+### Parámetros de salida
 
 Nombre | Tipo | Max Longitud | Descripción
 -- | -- | -- | --
