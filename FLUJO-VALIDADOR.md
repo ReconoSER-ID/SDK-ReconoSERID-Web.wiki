@@ -3,8 +3,9 @@
 <p>El sistema brinda la mayor cantidad de información posible al cliente para que este pueda determinar la identidad del ciudadano</p>
 
 
+# Metodos
 
-# TraerToken
+## TraerToken
 <p>Tipo de Método: POST</p>
 <p>Descripción: Método para solicitar un Token que permite habilitar todos los métodos de la API </p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6314/TraerToken>https://demorcs.olimpiait.com:6314/TraerToken</a></p>
@@ -29,7 +30,7 @@ expiresIn | Integer | 4 | Tiempo en el que expira el Token
 
 <br>
 
-# Solicitud Validación Estado
+## Solicitud Validación Estado
 <p>Método para generar o actualizar una solicitud de validación</p>
 <p>Tipo de Método: POST</p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6314/Validacion/SolicitudValidacionEstado</a>https://demorcs.olimpiait.com:6314/Validacion/SolicitudValidacionEstado</p>
@@ -68,7 +69,7 @@ Descripción | String | 1000 | Descripción   Error
 
 <br>
 
-# Guardar Biometría
+## Guardar Biometría
 
 <p>Método para capturar la selfi de la persona para ello requeriremos de tres parámetros de los pasos anteriores
 <br>
@@ -105,7 +106,7 @@ Descripción | String | 1000 | Descripción Error
 
 <br>
 
-# VALIDAR BIOMETRÍA
+## VALIDAR BIOMETRÍA
 
 <p>Método ejecutado Cuando <strong>estadoProceso</strong> tiene un valor de 2 lo cual significa que el usuario ya se encuentra enrrolado en el aplicativo</p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6317/ValidarBiometria</a>https://demorcs.olimpiait.com:6317/ValidarBiometria</p>
@@ -139,7 +140,7 @@ descripcion | String | 1000 | Descripción Error
 
 <br>
 
-# Guardar Documento Ambas Caras
+## Guardar Documento Ambas Caras
 
 <p>Método para guardar o actualizar documento</p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6317/GuardarDocumentoAmbasCaras</a>https://demorcs.olimpiait.com:6317/GuardarDocumentoAmbasCaras</p>
@@ -172,7 +173,7 @@ esExitosa | Boolean | bool | Campo donde se confirma si la prueba fue exitosa o 
 
 <br>
 
-# Validar Resultados
+## Validar Resultados
 
 <p>Método para consultar una solicitud de validación.</p>
 <p>Tipo de Método: POST</p>
