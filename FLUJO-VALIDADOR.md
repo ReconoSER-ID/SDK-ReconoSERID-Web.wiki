@@ -1,6 +1,12 @@
+# Descripción 
+
+<p>El sistema brinda la mayor cantidad de información posible al cliente para que este pueda determinar la identidad del ciudadano</p>
+
+
+
 # TraerToken
 <p>Tipo de Método: POST</p>
-<p>Descipción: Método para solicitar un Token que permite habilitar todos los métodos de la API </p>
+<p>Descripción: Método para solicitar un Token que permite habilitar todos los métodos de la API </p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6314/TraerToken>https://demorcs.olimpiait.com:6314/TraerToken</a></p>
 
 ### Parámetros de entrada
@@ -215,6 +221,12 @@ scoreRostroDocumento | int | 3 | Score de la validación facial   contra la foto
 fechaRegistro | datetime | N/A | Fecha y hora en que se creó   el proceso
 fechaFinalizacion | datetime | N/A | Fecha y hora en que finalizó   el proceso.
 servicios | Arreglo | N/A | Arreglo de objetos con los   detalles de cada servicio validado.
+
+<br>
+
+# Diagrama Secuencial
+
+![Flujo validador](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/blob/master/Imagenes%20documentacion/flujo%20validador.png)
 
 
 
