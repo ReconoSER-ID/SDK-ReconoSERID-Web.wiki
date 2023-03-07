@@ -21,7 +21,7 @@ clave | String | Si | 50 | Clave   entregada vía correo.
 
 <br>
 
-### Parámetros de Salida
+### Parámetros de salida
 
 Nombre | Tipo | Max Longitud | Descripción
 -- | -- | -- | --
