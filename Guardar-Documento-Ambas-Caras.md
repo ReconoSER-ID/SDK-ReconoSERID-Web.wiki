@@ -15,7 +15,7 @@ anverso.formato | String | Si | 10 | Formato   de imagen: <br> · JPG <br>  · P
 reverso.valor | String | Si | Varchar(Max) | B64 del documento lado posterior: <br>  Características: <br>  · Resolución   recomendada Full HD <br>  · Fotografías claras y bien enfocadas. <br> · Evitar   reflectancias en especial sobre el barcode y los datos del ciudadano. <br>  · Permitir visualizar   los bordes del documento. <br>  · Ubicar documento   sobre un fondo uniforme.
 reverso.formato | String | Si | 10 | Formato   de imagen: <br>  · JPG <br>  · PNG
 
-### Parámetros de Salida
+### Parámetros de salida
 
 Nombre | Tipo | Max Longitud | Descripción
 -- | -- | -- | --
