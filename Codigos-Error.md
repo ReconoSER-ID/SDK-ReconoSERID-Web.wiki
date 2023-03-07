@@ -103,10 +103,3 @@ Código | Descripción
 600 | No se detecta   un rostro en la imagen, reintente nuevamente.
 951 | No tiene más   reintentos posibles
 952 | Validación   enviada a central forense.
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
