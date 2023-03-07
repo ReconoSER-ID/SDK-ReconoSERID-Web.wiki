@@ -20,7 +20,7 @@ valor | String | Si | Varchar(Max) | Imagen en B64 <br>   Características: <br>
 formato | String | Si | 10 | Formato de la imagen: <br> · JPG <br> · PNG
 usuario | String | Si | 50 | Usuario que hace el   proceso
 
-### Parámetros de Salida
+### Parámetros de salida
 
 Nombre | Tipo | Max Longitud | Descripción
 -- | -- | -- | --
