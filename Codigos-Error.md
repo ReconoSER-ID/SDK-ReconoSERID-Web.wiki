@@ -95,7 +95,7 @@ Código | Descripción
 823 | Error de   validación documento no válido para Edad.
 824 | Error de   validación, Id no encontrado.
 825 | Error de   validación, Clave de elector no encontrada.
-826 | Error de   validación, Número Ocr no encontrado.
+826 | Error de   validación, Número OCR no encontrado.
 827 | Error de   validación, Fecha de registro no encontrada.
 828 | No fue   posible leer la información del documento (Barcode).
 830 | No existe una   imagen para validar que corresponda a la persona.
