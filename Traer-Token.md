@@ -1,5 +1,5 @@
 <p>Tipo de Método: POST</p>
-<p>Descripción: Método para solicitar un Token que permite habilitar todos los métodos de la API </p>
+<p>Descripción: Método para solicitar un token que permite habilitar todos los métodos de la API </p>
 <p>Endpoint: <a href=https://demorcs.olimpiait.com:6314/TraerToken>https://demorcs.olimpiait.com:6314/TraerToken</a></p>
 
 ### Parámetros de entrada
