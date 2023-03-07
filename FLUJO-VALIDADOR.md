@@ -12,9 +12,9 @@
 <br>
 <strong>• Enrolamiento:</strong> Se revisa la validación facial contra la foto del documento. El score de esta validación se presenta en el parámetro scoreRostroDocumento y su parámetro de aprobación es comparacionRostroDocumento
 <br>
-<strong>• Validación: </strong> Se revisa la validación facial contra la biometría enrolada. El score de esta validación se presenta en el servicio de biometría facial frontal en el parámetro score y su parámetro de aprobación es Aprobado.  
+<strong>• Validación: </strong> Se revisa la validación facial contra la biometría enrolada. El score de esta validación se presenta en el servicio de biometría facial frontal en el parámetro score y su parámetro de aprobación es aprobado.  
 </p>
-<p><strong>6. Validación de documento: </strong>El sistema posee 2 niveles de acidez en las validaciones de documento, por defecto se tiene parametrizado el más estricto, esto implica que el validador Web no permitirá continuar con el proceso hasta que la validación del documento sea exitosa. Si el convenio presenta esta personalización no es necesaria realizar ninguna validación con la respuesta. Si el convenio tiene parametrizado el nivel intermedio, el validador Web si dejará continuar con el proceso, en este caso se deben validar los campos de los servicios de biometría documento: score y documentIsValid</p>
+<p><strong>6. Validación de documento: </strong>El sistema posee 2 niveles de acidez en las validaciones de documento, por defecto se tiene parametrizado el más estricto, esto implica que el validador web no permitirá continuar con el proceso hasta que la validación del documento sea exitosa. Si el convenio presenta esta personalización no es necesaria realizar ninguna validación con la respuesta. Si el convenio tiene parametrizado el nivel intermedio, el validador Web si dejará continuar con el proceso, en este caso se deben validar los campos de los servicios de biometría documento: score y documentIsValid</p>
 <p><strong>7. Validación OTP: </strong>El OTP se valida en el validador Web y no dejará finalizar el proceso hasta que haya sido validado correctamente, por lo que solo es necesario validar que exista el objeto en servicios correspondiente a la validación de OTP. </p>
 
 
