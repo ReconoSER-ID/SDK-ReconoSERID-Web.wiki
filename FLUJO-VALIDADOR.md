@@ -23,7 +23,7 @@
 1. [Traer Token](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Traer-Token)
 2. [Solicitud Validación Estado](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Solicitud-Validaci%C3%B3n-Estado)
 3. [Guardar Biometría](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Guardar-Biometr%C3%ADa)
-4. [VALIDAR BIOMETRÍA](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/VALIDAR-BIOMETR%C3%8DA)
+4. [Validar Biometría](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/VALIDAR-BIOMETR%C3%8DA)
 5. [Guardar Documento Ambas Caras](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Guardar-Documento-Ambas-Caras)
 6. [Validar Resultados](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Validar-Resultados)
 7. [Códigos De Error](https://github.com/ReconoSER-ID/SDK-ReconoSERID-Web/wiki/Codigos-Error)
