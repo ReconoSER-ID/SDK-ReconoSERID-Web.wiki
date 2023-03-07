@@ -11,7 +11,7 @@ procesoConvenioGuid | String | Si | 36 | Identificador   del proceso convenio
 usuario | String | Si | 50 | Usuario   que realizará la consulta
 clave | String | Si | 50 | Contraseña   del usuario
 
-### Parámetros de Salida
+### Parámetros de salida
 
 Nombre | Tipo | Max Longitud | Descripción
 -- | -- | -- | --
